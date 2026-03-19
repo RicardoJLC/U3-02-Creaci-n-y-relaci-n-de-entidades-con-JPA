@@ -1,0 +1,14 @@
+aplicaciones\edu\mx\aplicacionesAli\models\permits\BeanPermit.class
+aplicaciones\edu\mx\aplicacionesAli\AplicacionesAliApplication.class
+aplicaciones\edu\mx\aplicacionesAli\repositories\BeanUserRepository.class
+aplicaciones\edu\mx\aplicacionesAli\models\users\BeanRole.class
+aplicaciones\edu\mx\aplicacionesAli\models\phone\BeanPhone.class
+aplicaciones\edu\mx\aplicacionesAli\models\users\BeanUser.class
+aplicaciones\edu\mx\aplicacionesAli\repositories\BeanCourseRepository.class
+aplicaciones\edu\mx\aplicacionesAli\models\ENUM_ROLE.class
+aplicaciones\edu\mx\aplicacionesAli\models\students\BeanStudent.class
+aplicaciones\edu\mx\aplicacionesAli\repositories\BeanRoleRepository.class
+aplicaciones\edu\mx\aplicacionesAli\models\students\ENUM_GENDER.class
+aplicaciones\edu\mx\aplicacionesAli\models\course\BeanCourse.class
+aplicaciones\edu\mx\aplicacionesAli\repositories\BeanPermitRepository.class
+aplicaciones\edu\mx\aplicacionesAli\repositories\BeanStudentRepository.class
